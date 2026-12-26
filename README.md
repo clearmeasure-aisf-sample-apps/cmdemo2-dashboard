@@ -1696,3 +1696,7 @@ marks nothing, and unlike the cost it does not keep the last good one: a deploym
 page can no longer read would stay marked for ever. The next reading marks again. A mark is no state: it changes no
 tile's state, no summary and no banner, and it is no event in "What just happened" (a web app that reports another
 version is, see there).
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
